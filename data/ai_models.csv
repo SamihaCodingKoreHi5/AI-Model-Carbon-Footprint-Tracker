@@ -1,0 +1,6 @@
+Model,Energy_kWh,Carbon_kg,Water_Liters,Sustainability_Score
+GPT-4,1200,550,900,65
+Claude,1000,450,800,75
+Gemini,950,400,700,80
+DeepSeek,700,300,500,88
+Llama,800,350,600,85
